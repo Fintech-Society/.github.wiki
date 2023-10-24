@@ -4,4 +4,4 @@ Here you can find information about the society and the surrounding topics in qu
 
 # Main pages
 
-# [Learning python](https://github.com/Fintech-Society/.github/wiki/Learning-python)
+ - [Learning python](https://github.com/Fintech-Society/.github/wiki/Learning-python)
