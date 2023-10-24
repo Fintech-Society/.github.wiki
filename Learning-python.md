@@ -1,4 +1,4 @@
-Check out our learning python resources or the content below:
+Check out our [learning python repository](https://github.com/Fintech-Society/Learn-Python) or the content below:
 
 Brocode
 - https://www.youtube.com/watch?v=XKHEtdqhLK8
